@@ -1,6 +1,6 @@
 # This repo is not maintained anymore
 
-> **Canonical remote**: `http://100.109.222.14:3005/jordan/gekko.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). Historical origin: `github.com/jordanlanch/gekko`.
+> **Official repo**: `http://100.109.222.14:3005/jordan/gekko.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). All work lives here. Historical origin: `github.com/jordanlanch/gekko`.
 
 I am officially not maintaining this project anymore. It was an amazing journey and I want to thank everyone for
 playing the role in this amazing story!
